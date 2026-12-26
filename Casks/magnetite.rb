@@ -3,11 +3,11 @@
 cask "magnetite" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.0.36"
-  sha256 arm:          "826ab5f15aa781e5c50c3275c2381c780856af55dd447ddc849f77809dd70a0f",
-         intel:        "499473d48bf1d82f5df554e6b2bd9172ae98ff9304f8f6c38ef1400b8867e17b",
-         arm64_linux:  "5022f5ed5c1522b174a4a73a5cd25b7c7236ff7a8bacd21b2ad8dc00f7642f25",
-         x86_64_linux: "9ab3096f9cabc4f0e7e588a40bf630d4c98dd82c68e5365203db52ee136588dc"
+  version "0.0.38"
+  sha256 arm:          "2f81de4a84ef063f6ad251b2ca2e5be58fbdefaec6da7ba543a7914293ca8e9c",
+         intel:        "fc7af79ad813de6dbe7eb8a4eafc63558ab4472418772ae45f054af72bb180ff",
+         arm64_linux:  "592e2842a0a2b8e08961b985d2e71e1851409b0d9b6002899beed51eaef9488a",
+         x86_64_linux: "864c105e9e21a7fcdec8ebbdda245ed82f6e27ed6b38a345dbb2515a04ba877c"
 
   on_macos do
     url "https://github.com/magnetite-browser/magnetite/releases/download/v#{version}/Magnetite-#{version}-macos-#{arch}.zip"
